@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allabakshu123.github.io/A1-Decorator-Suppliers/sitemap.xml

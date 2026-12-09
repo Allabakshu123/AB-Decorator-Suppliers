@@ -3,294 +3,243 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rental Stock & Equipment - A1 Decorator & Suppliers</title>
+    <title>Rental Stock &amp; Equipment | A1 Decorator &amp; Suppliers</title>
+    <meta name="description" content="Event rentals from A1 Decorator &amp; Suppliers: royal chairs, cooking vessels (degchi), gas and wooden stoves, water drums, fans and coolers.">
+    <meta name="theme-color" content="#1b0810">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rental Stock &amp; Equipment | A1 Decorator &amp; Suppliers">
+    <meta property="og:description" content="Event rentals from A1 Decorator &amp; Suppliers: royal chairs, cooking vessels (degchi), gas and wooden stoves, water drums, fans and coolers.">
+    <meta property="og:url" content="https://allabakshu123.github.io/A1-Decorator-Suppliers/stock.html">
+    <meta property="og:image" content="https://allabakshu123.github.io/A1-Decorator-Suppliers/chair3.jpeg">
+    <meta property="og:site_name" content="A1 Decorator &amp; Suppliers">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://allabakshu123.github.io/A1-Decorator-Suppliers/stock.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gray-950 text-gray-100 font-sans antialiased">
+<body class="site antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] btn btn-gold">Skip to content</a>
 
-    <!-- Header Bar -->
-    <header class="bg-gray-900 border-b border-gray-800 py-4 px-6 sticky top-0 z-50 flex items-center justify-between">
-        <div class="flex items-center space-x-3">
-            <a href="index.html" class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-gray-950 font-black text-xl shadow-lg">
-                A1
+    <header class="site-head">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <a href="index.html" class="flex items-center gap-3 min-w-0" aria-label="A1 Decorator &amp; Suppliers, home">
+                <span class="shrink-0 w-10 h-10 rounded-full flex items-center justify-center f-display text-xl" style="background:var(--marigold);color:#2a1200">A1</span>
+                <span class="f-display text-lg sm:text-xl leading-none"><span class="sm:hidden">A1 Decorator</span><span class="hidden sm:inline">A1 Decorator &amp; Suppliers</span></span>
             </a>
-            <div>
-                <h1 class="text-base md:text-lg font-bold text-white uppercase tracking-wider">Rental Stock & Equipment</h1>
-                <p class="text-xs text-gray-400">A1 Decorator & Suppliers (Prop: S. Allabakash)</p>
+            <nav aria-label="Main" class="hidden lg:flex items-center gap-1"><a href="index.html" class="nav-link">Home</a><a href="light-decoration.html" class="nav-link">Light decoration</a><a href="stage-decoration.html" class="nav-link">Stage decoration</a><a href="stock.html" class="nav-link" aria-current="page">Rentals</a><a href="index.html#enquiry" class="nav-link">Enquire</a></nav>
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="tel:+919491420236" class="btn btn-line btn-sm hide-sm"><i class="fa-solid fa-phone"></i> Call</a>
+                <a href="https://wa.me/919491420236?text=Hello%20A1%20Decorator%2C%20I%20would%20like%20to%20inquire%20about%20event%20services." target="_blank" rel="noopener" class="btn btn-wa btn-sm" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-lg"></i><span class="hidden sm:inline">WhatsApp</span></a>
+                <details class="lg:hidden relative">
+                    <summary class="btn btn-line btn-sm" aria-label="Menu"><i class="fa-solid fa-bars"></i></summary>
+                    <nav aria-label="Main (mobile)" class="absolute right-0 mt-3 w-56 p-2 rounded-2xl s-wine bd shadow-2xl"><a href="index.html" class="nav-link block">Home</a><a href="light-decoration.html" class="nav-link block">Light decoration</a><a href="stage-decoration.html" class="nav-link block">Stage decoration</a><a href="stock.html" class="nav-link block" aria-current="page">Rentals</a><a href="index.html#enquiry" class="nav-link block">Enquire</a></nav>
+                </details>
             </div>
         </div>
-        <a href="index.html" class="bg-gray-800 hover:bg-gray-700 text-amber-400 border border-amber-500/30 px-4 py-2 rounded-xl text-xs font-semibold transition-all">
-            <i class="fa-solid fa-arrow-left mr-1"></i> Back to Home
-        </a>
     </header>
 
-    <!-- Main Content -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div class="text-center max-w-2xl mx-auto mb-16">
-            <span class="text-amber-400 text-xs font-bold uppercase tracking-widest bg-amber-500/10 px-3 py-1 rounded-full">Available For Rent</span>
-            <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-3 mb-3">Our Complete Rental Inventory</h2>
-            <p class="text-gray-400 text-sm">Explore our wide range of event chairs, cooking vessels, stoves, drums, and cooling appliances. Click any image to zoom in.</p>
+    <section class="relative overflow-hidden" style="background:radial-gradient(60% 120% at 50% 0%, rgba(246,168,28,.16), rgba(27,8,16,0) 70%)">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-24 pb-14 text-center">
+            <h1 class="f-display text-5xl md:text-6xl mb-5">Rentals</h1>
+            <p class="t-muted text-lg max-w-xl mx-auto">Chairs, cooking vessels, stoves, water drums, fans and coolers for your function. Message us for sizes and rates.</p>
         </div>
+    </section>
 
-        <!-- SECTION 1: CHAIRS & SEATING -->
-        <div class="mb-16">
-            <h3 class="text-2xl font-bold text-white mb-6 border-b border-gray-800 pb-3 flex items-center">
-                <i class="fa-solid fa-chair text-amber-400 mr-3"></i> Chairs & Royal Seating
-            </h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <!-- Chair 1 -->
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-xl hover:border-amber-500/50 transition-all group">
-                    <div class="h-60 overflow-hidden bg-gray-950 relative cursor-pointer" onclick="openLightbox('chair.jpeg', 'Royal Throne Chair')">
-                        <img src="chair.jpeg" alt="Royal Throne Chair" onerror="this.src='https://images.unsplash.com/photo-1580481077494-e3299ac25694?auto=format&fit=crop&q=80&w=800'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-semibold">
-                            <i class="fa-solid fa-magnifying-glass-plus mr-1.5 text-amber-400"></i> Click to Zoom
-                        </div>
-                    </div>
-                    <div class="p-4">
-                        <h4 class="font-bold text-white text-sm mb-1">Royal Throne Chair</h4>
-                        <p class="text-xs text-gray-400 mb-3">Velvet red & silver finish for bride/groom.</p>
-                        <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Royal%20Throne%20Chairs." target="_blank" class="w-full block text-center bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold py-2 rounded-xl text-xs transition-all">
-                            <i class="fa-brands fa-whatsapp mr-1"></i> Rent on WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Chair 2 -->
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-xl hover:border-amber-500/50 transition-all group">
-                    <div class="h-60 overflow-hidden bg-gray-950 relative cursor-pointer" onclick="openLightbox('chair1.jpg', 'Royal Dunlop / VIP Chairs')">
-                        <img src="chair1.jpg" alt="Royal Dunlop Chairs" onerror="this.src='https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&q=80&w=800'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-semibold">
-                            <i class="fa-solid fa-magnifying-glass-plus mr-1.5 text-amber-400"></i> Click to Zoom
-                        </div>
-                    </div>
-                    <div class="p-4">
-                        <h4 class="font-bold text-white text-sm mb-1">Royal Dunlop VIP Chairs</h4>
-                        <p class="text-xs text-gray-400 mb-3">Premium cushioned event seating sets.</p>
-                        <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Royal%20Dunlop%20VIP%20Chairs." target="_blank" class="w-full block text-center bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold py-2 rounded-xl text-xs transition-all">
-                            <i class="fa-brands fa-whatsapp mr-1"></i> Rent on WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Chair 3 -->
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-xl hover:border-amber-500/50 transition-all group">
-                    <div class="h-60 overflow-hidden bg-gray-950 relative cursor-pointer" onclick="openLightbox('chair2.jpeg', 'Standard Plastic Chairs')">
-                        <img src="chair2.jpeg" alt="Standard Plastic Chairs" onerror="this.src='https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&q=80&w=800'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-semibold">
-                            <i class="fa-solid fa-magnifying-glass-plus mr-1.5 text-amber-400"></i> Click to Zoom
-                        </div>
-                    </div>
-                    <div class="p-4">
-                        <h4 class="font-bold text-white text-sm mb-1">Standard Plastic Chairs</h4>
-                        <p class="text-xs text-gray-400 mb-3">Sturdy chairs available in bulk quantities.</p>
-                        <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Standard%20Plastic%20Chairs." target="_blank" class="w-full block text-center bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold py-2 rounded-xl text-xs transition-all">
-                            <i class="fa-brands fa-whatsapp mr-1"></i> Rent on WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Chair 4 -->
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden shadow-xl hover:border-amber-500/50 transition-all group">
-                    <div class="h-60 overflow-hidden bg-gray-950 relative cursor-pointer" onclick="openLightbox('chair3.jpeg', 'Royal Golden Sofa Set')">
-                        <img src="chair3.jpeg" alt="Royal Golden Sofa Set" onerror="this.src='https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-semibold">
-                            <i class="fa-solid fa-magnifying-glass-plus mr-1.5 text-amber-400"></i> Click to Zoom
-                        </div>
-                    </div>
-                    <div class="p-4">
-                        <h4 class="font-bold text-white text-sm mb-1">Royal Golden Sofa Set</h4>
-                        <p class="text-xs text-gray-400 mb-3">Luxurious golden carved sofa for receptions.</p>
-                        <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Royal%20Golden%20Sofa%20Sets." target="_blank" class="w-full block text-center bg-amber-500 hover:bg-amber-400 text-gray-950 font-bold py-2 rounded-xl text-xs transition-all">
-                            <i class="fa-brands fa-whatsapp mr-1"></i> Rent on WhatsApp
-                        </a>
-                    </div>
-                </div>
-
+    <main id="main" class="max-w-7xl mx-auto px-4 sm:px-6 pb-20">
+        <section class="mb-16">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-14 h-14 rounded-full flex items-center justify-center text-2xl" style="background:var(--wine2);color:var(--marigold)"><i class="fa-solid fa-chair"></i></div>
+                <h2 class="f-display text-3xl">Chairs and royal seating</h2>
             </div>
-        </div>
-
-        <!-- SECTION 2: COOKING VESSELS (DEGCHI) -->
-        <div class="mb-16">
-            <h3 class="text-2xl font-bold text-white mb-6 border-b border-gray-800 pb-3 flex items-center">
-                <i class="fa-solid fa-utensils text-amber-400 mr-3"></i> Cooking Vessels (All Sizes / Degchi)
-            </h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-pot-food"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Large Catering Degchis</h4>
-                        <p class="text-xs text-gray-400 mb-4">Heavy-duty aluminum cooking vessels available in all large capacities for weddings and community feasts (Biryani vessels).</p>
-                    </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20need%20Large%20Cooking%20Vessels%20(Degchi)%20for%20rent." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Sizes & Rates
-                    </a>
+            <div class="columns-1 sm:columns-2 lg:columns-4 gap-6">
+            <article class="card mb-6 break-inside-avoid">
+                <button type="button" class="shot" data-zoom="chair.jpeg" data-caption="Royal throne chair" aria-label="View larger: Royal throne chair">
+                    <img src="chair.jpeg" width="1400" height="1049" alt="Royal throne chair" loading="lazy" decoding="async">
+                    <span class="zoom-tip" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </button>
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg mb-1">Royal throne chair</h3>
+                    <p class="t-muted text-base mb-4">Velvet red and silver finish for bride and groom.</p>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Royal%20Throne%20Chairs." target="_blank" rel="noopener" class="btn btn-gold btn-sm w-full"><i class="fa-brands fa-whatsapp text-lg"></i> Rent on WhatsApp</a>
                 </div>
-
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-bowl-food"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Medium & Small Vessels</h4>
-                        <p class="text-xs text-gray-400 mb-4">Various sizes of pots, handis, and boiling vessels for curries, dal, and side dishes.</p>
-                    </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20need%20Medium%20and%20Small%20Cooking%20Vessels%20for%20rent." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Sizes & Rates
-                    </a>
+            </article>
+            <article class="card mb-6 break-inside-avoid">
+                <button type="button" class="shot" data-zoom="chair1.jpg" data-caption="Royal Dunlop VIP chairs" aria-label="View larger: Royal Dunlop VIP chairs">
+                    <img src="chair1.jpg" width="399" height="501" alt="Royal Dunlop VIP chairs" loading="lazy" decoding="async">
+                    <span class="zoom-tip" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </button>
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg mb-1">Royal Dunlop VIP chairs</h3>
+                    <p class="t-muted text-base mb-4">Premium cushioned event seating sets.</p>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Royal%20Dunlop%20VIP%20Chairs." target="_blank" rel="noopener" class="btn btn-gold btn-sm w-full"><i class="fa-brands fa-whatsapp text-lg"></i> Rent on WhatsApp</a>
                 </div>
-
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-plate-wheat"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Serving Utensils & Plates</h4>
-                        <p class="text-xs text-gray-400 mb-4">Large serving spoons, ladles, trays, buckets, and dining plates for catering teams.</p>
-                    </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20need%20serving%20utensils%20and%20plates%20for%20rent." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Utensils
-                    </a>
+            </article>
+            <article class="card mb-6 break-inside-avoid">
+                <button type="button" class="shot" data-zoom="chair2.jpeg" data-caption="Standard plastic chairs" aria-label="View larger: Standard plastic chairs">
+                    <img src="chair2.jpeg" width="837" height="837" alt="Standard plastic chairs" loading="lazy" decoding="async">
+                    <span class="zoom-tip" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </button>
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg mb-1">Standard plastic chairs</h3>
+                    <p class="t-muted text-base mb-4">Sturdy chairs available in bulk quantities.</p>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Standard%20Plastic%20Chairs." target="_blank" rel="noopener" class="btn btn-gold btn-sm w-full"><i class="fa-brands fa-whatsapp text-lg"></i> Rent on WhatsApp</a>
                 </div>
-
+            </article>
+            <article class="card mb-6 break-inside-avoid">
+                <button type="button" class="shot" data-zoom="chair3.jpeg" data-caption="Royal golden sofa set" aria-label="View larger: Royal golden sofa set">
+                    <img src="chair3.jpeg" width="1400" height="1049" alt="Royal golden sofa set" loading="lazy" decoding="async">
+                    <span class="zoom-tip" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                </button>
+                <div class="p-5">
+                    <h3 class="font-semibold text-lg mb-1">Royal golden sofa set</h3>
+                    <p class="t-muted text-base mb-4">Luxurious golden carved sofa for receptions.</p>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Royal%20Golden%20Sofa%20Sets." target="_blank" rel="noopener" class="btn btn-gold btn-sm w-full"><i class="fa-brands fa-whatsapp text-lg"></i> Rent on WhatsApp</a>
+                </div>
+            </article>
             </div>
-        </div>
+        </section>
 
-        <!-- SECTION 3: STOVES (GAS & WOODEN) -->
-        <div class="mb-16">
-            <h3 class="text-2xl font-bold text-white mb-6 border-b border-gray-800 pb-3 flex items-center">
-                <i class="fa-solid fa-fire-burner text-amber-400 mr-3"></i> Cooking Stoves (Gas & Wooden Stoves)
-            </h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-burn"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Commercial Gas Stoves & Burners</h4>
-                        <p class="text-xs text-gray-400 mb-4">High-pressure commercial gas burners and multi-burner stands designed for fast bulk cooking during functions.</p>
-                    </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Commercial%20Gas%20Stoves." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Gas Stoves
-                    </a>
-                </div>
-
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-fire"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Traditional Wooden Stoves</h4>
-                        <p class="text-xs text-gray-400 mb-4">Heavy-duty traditional wooden/firewood stoves (bhattis) for authentic large-scale wedding cooking and feasts.</p>
-                    </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Traditional%20Wooden%20Stoves%20(Bhatti)." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Wooden Stoves
-                    </a>
-                </div>
-
+        <section class="grid lg:grid-cols-[17rem_1fr] gap-6 lg:gap-12 mb-16">
+            <div>
+                <div class="w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-4" style="background:var(--wine2);color:var(--marigold)"><i class="fa-solid fa-utensils"></i></div>
+                <h2 class="f-display text-3xl mb-2">Cooking vessels</h2>
+                <p class="t-muted text-base">All sizes, for weddings and community feasts.</p>
             </div>
-        </div>
-
-        <!-- SECTION 4: WATER DRUMS & COOLING (FANS & COOLERS) -->
-        <div class="mb-16">
-            <h3 class="text-2xl font-bold text-white mb-6 border-b border-gray-800 pb-3 flex items-center">
-                <i class="fa-solid fa-water text-amber-400 mr-3"></i> Water Drums, Table Fans & Coolers
-            </h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
+            <ul>
+                <li class="rate-row">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-bottle-water"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Heavy-Duty Water Drums</h4>
-                        <p class="text-xs text-gray-400 mb-4">Clean, high-capacity water storage drums for drinking water and kitchen washing during events.</p>
+                        <h4 class="font-semibold text-lg">Large catering degchis</h4>
+                        <p class="t-muted text-base">Heavy-duty aluminum vessels in all large capacities, including biryani vessels.</p>
                     </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Water%20Drums." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Water Drums
-                    </a>
-                </div>
-
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20need%20Large%20Cooking%20Vessels%20%28Degchi%29%20for%20rent." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask sizes and rates</a>
+                </li>
+                <li class="rate-row">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-fan"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Table Fans & Pedestal Fans</h4>
-                        <p class="text-xs text-gray-400 mb-4">High-speed table fans and standing pedestal fans to keep guests comfortable throughout the venue.</p>
+                        <h4 class="font-semibold text-lg">Medium and small vessels</h4>
+                        <p class="t-muted text-base">Pots, handis and boiling vessels for curries, dal and side dishes.</p>
                     </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Table%20and%20Pedestal%20Fans." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Fans
-                    </a>
-                </div>
-
-                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20need%20Medium%20and%20Small%20Cooking%20Vessels%20for%20rent." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask sizes and rates</a>
+                </li>
+                <li class="rate-row">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4">
-                            <i class="fa-solid fa-snowflake"></i>
-                        </div>
-                        <h4 class="font-bold text-white text-base mb-2">Air Coolers</h4>
-                        <p class="text-xs text-gray-400 mb-4">Large desert air coolers for powerful cooling during summer functions and gatherings.</p>
+                        <h4 class="font-semibold text-lg">Serving utensils and plates</h4>
+                        <p class="t-muted text-base">Serving spoons, ladles, trays, buckets and dining plates for catering teams.</p>
                     </div>
-                    <a href="https://wa.me/919491420236?text=Hi,%20I%20want%20to%20rent%20Air%20Coolers." target="_blank" class="w-full text-center bg-gray-800 hover:bg-amber-500 hover:text-gray-950 text-amber-400 font-bold py-2.5 rounded-xl border border-amber-500/30 text-xs transition-all">
-                        Inquire Coolers
-                    </a>
-                </div>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20need%20serving%20utensils%20and%20plates%20for%20rent." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask about utensils</a>
+                </li>
+            </ul>
+        </section>
 
+        <section class="grid lg:grid-cols-[17rem_1fr] gap-6 lg:gap-12 mb-16">
+            <div>
+                <div class="w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-4" style="background:var(--wine2);color:var(--marigold)"><i class="fa-solid fa-fire-burner"></i></div>
+                <h2 class="f-display text-3xl mb-2">Cooking stoves</h2>
+                <p class="t-muted text-base">Gas and wooden stoves for bulk cooking.</p>
             </div>
-        </div>
+            <ul>
+                <li class="rate-row">
+                    <div>
+                        <h4 class="font-semibold text-lg">Commercial gas stoves and burners</h4>
+                        <p class="t-muted text-base">High-pressure burners and multi-burner stands for fast bulk cooking during functions.</p>
+                    </div>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Commercial%20Gas%20Stoves." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask about gas stoves</a>
+                </li>
+                <li class="rate-row">
+                    <div>
+                        <h4 class="font-semibold text-lg">Traditional wooden stoves</h4>
+                        <p class="t-muted text-base">Heavy-duty firewood stoves (bhattis) for large-scale wedding cooking and feasts.</p>
+                    </div>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Traditional%20Wooden%20Stoves%20%28Bhatti%29." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask about wooden stoves</a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="grid lg:grid-cols-[17rem_1fr] gap-6 lg:gap-12 mb-16">
+            <div>
+                <div class="w-14 h-14 rounded-full flex items-center justify-center text-2xl mb-4" style="background:var(--wine2);color:var(--marigold)"><i class="fa-solid fa-water"></i></div>
+                <h2 class="f-display text-3xl mb-2">Water and cooling</h2>
+                <p class="t-muted text-base">Water drums, fans and air coolers for guest comfort.</p>
+            </div>
+            <ul>
+                <li class="rate-row">
+                    <div>
+                        <h4 class="font-semibold text-lg">Heavy-duty water drums</h4>
+                        <p class="t-muted text-base">Clean, high-capacity drums for drinking water and kitchen washing.</p>
+                    </div>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Water%20Drums." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask about drums</a>
+                </li>
+                <li class="rate-row">
+                    <div>
+                        <h4 class="font-semibold text-lg">Table fans and pedestal fans</h4>
+                        <p class="t-muted text-base">High-speed table fans and standing fans to keep guests comfortable.</p>
+                    </div>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Table%20and%20Pedestal%20Fans." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask about fans</a>
+                </li>
+                <li class="rate-row">
+                    <div>
+                        <h4 class="font-semibold text-lg">Air coolers</h4>
+                        <p class="t-muted text-base">Large desert air coolers for summer functions and gatherings.</p>
+                    </div>
+                    <a href="https://wa.me/919491420236?text=Hi%2C%20I%20want%20to%20rent%20Air%20Coolers." target="_blank" rel="noopener" class="btn btn-line btn-sm shrink-0">Ask about coolers</a>
+                </li>
+            </ul>
+        </section>
 
     </main>
 
-    <!-- Lightbox Modal for Zooming -->
-    <div id="lightboxModal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4 backdrop-blur-md">
-        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-3xl hover:text-amber-400 transition-colors bg-gray-900/60 w-12 h-12 rounded-full flex items-center justify-center border border-gray-700">
-            <i class="fa-solid fa-xmark"></i>
-        </button>
-        <div class="max-w-5xl max-h-[90vh] flex flex-col items-center">
-            <img id="lightboxImg" src="" alt="Zoomed Item" class="max-w-full max-h-[80vh] object-contain rounded-2xl shadow-2xl border border-gray-800">
-            <p id="lightboxCaption" class="text-white text-base font-semibold mt-4 tracking-wide"></p>
+    <section class="s-gold">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <p class="f-display text-3xl md:text-4xl">Need several items? Send one enquiry.</p>
+            <a href="index.html#enquiry" class="btn btn-dark"><i class="fa-solid fa-paper-plane"></i> Send an enquiry</a>
         </div>
+    </section>
+
+    <!-- Lightbox Modal for Zooming -->
+    <div id="lightbox" class="fixed inset-0 z-[90] bg-black/90 hidden items-center justify-center p-4 backdrop-blur-md" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button type="button" data-lb="close" aria-label="Close" class="absolute top-4 right-4 sm:top-6 sm:right-6 text-white text-2xl hover:text-amber-400 transition-colors bg-gray-900/60 w-12 h-12 rounded-full flex items-center justify-center border border-gray-700"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" data-lb="prev" aria-label="Previous image" class="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 text-white hover:text-amber-400 bg-gray-900/60 w-11 h-11 rounded-full flex items-center justify-center border border-gray-700"><i class="fa-solid fa-chevron-left"></i></button>
+        <button type="button" data-lb="next" aria-label="Next image" class="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 text-white hover:text-amber-400 bg-gray-900/60 w-11 h-11 rounded-full flex items-center justify-center border border-gray-700"><i class="fa-solid fa-chevron-right"></i></button>
+        <figure class="max-w-5xl max-h-[90vh] flex flex-col items-center">
+            <img id="lightboxImg" alt="" class="max-w-full max-h-[78vh] object-contain rounded-2xl shadow-2xl border border-gray-800">
+            <figcaption id="lightboxCaption" class="text-white text-base font-semibold mt-4 tracking-wide text-center"></figcaption>
+        </figure>
     </div>
 
-    <!-- JavaScript for Lightbox Zoom -->
-    <script>
-        function openLightbox(imgSrc, captionText) {
-            const modal = document.getElementById('lightboxModal');
-            const img = document.getElementById('lightboxImg');
-            const caption = document.getElementById('lightboxCaption');
+    <a href="https://wa.me/919491420236?text=Hello%20A1%20Decorator%2C%20I%20would%20like%20to%20inquire%20about%20event%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+       class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full btn-wa text-3xl flex items-center justify-center shadow-2xl transition-all"><i class="fa-brands fa-whatsapp"></i></a>
 
-            img.src = imgSrc;
-            caption.innerText = captionText;
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeLightbox() {
-            const modal = document.getElementById('lightboxModal');
-            modal.classList.remove('flex');
-            modal.classList.add('hidden');
-        }
-
-        document.getElementById('lightboxModal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeLightbox();
-            }
-        });
-    </script>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900 border-t border-gray-800 text-center py-8 text-xs text-gray-400 mt-20">
-        <p>A1 Decorator & Suppliers | Contact: +91 94914 20236</p>
-        <p class="mt-1">&copy; 2026 All Rights Reserved.</p>
+    <footer class="s-wine bd-t mt-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid gap-10 md:grid-cols-3">
+            <div>
+                <p class="f-display text-2xl mb-3">A1 Decorator &amp; Suppliers</p>
+                <p class="t-muted text-base">Prop: S. Allabakash</p>
+                <p class="t-muted text-base">Next to Food Nation and opposite the driving school</p>
+            </div>
+            <nav aria-label="Footer">
+                <p class="font-semibold mb-3 t-gold">Pages</p>
+                <ul class="space-y-1.5 text-base">
+                    <li><a class="hover:text-amber-300" href="light-decoration.html">Light decoration</a></li>
+                    <li><a class="hover:text-amber-300" href="stage-decoration.html">Stage decoration</a></li>
+                    <li><a class="hover:text-amber-300" href="stock.html">Rentals</a></li>
+                    <li><a class="hover:text-amber-300" href="index.html#enquiry">Send an enquiry</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="font-semibold mb-3 t-gold">Contact</p>
+                <p class="mb-3"><a href="tel:+919491420236" class="text-xl font-semibold hover:text-amber-300">+91 94914 20236</a></p>
+                <a href="https://wa.me/919491420236?text=Hello%20A1%20Decorator%2C%20I%20would%20like%20to%20inquire%20about%20event%20services." target="_blank" rel="noopener" class="btn btn-wa btn-sm"><i class="fa-brands fa-whatsapp text-lg"></i> Message on WhatsApp</a>
+            </div>
+        </div>
+        <div class="bd-t text-center py-5 text-sm t-muted">&copy; 2026 A1 Decorator &amp; Suppliers. All rights reserved.</div>
     </footer>
 
+    <script src="site.js"></script>
 </body>
 </html>

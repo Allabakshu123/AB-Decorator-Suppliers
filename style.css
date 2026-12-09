@@ -1,0 +1,100 @@
+/* A1 Decorator & Suppliers - look and feel (on top of Tailwind) */
+:root {
+  --night: #1b0810;
+  --wine: #2d0f1c;
+  --wine2: #43182a;
+  --line: #64293f;
+  --marigold: #f6a81c;
+  --haldi: #ffd65a;
+  --kumkum: #d6243f;
+  --leaf: #2f7d4f;
+  --text: #f8eee3;
+  --muted: #d2b9ab;
+}
+html { scroll-behavior: smooth; }
+body.site { background: var(--night); color: var(--text); font-family: 'Hind', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 1.0625rem; line-height: 1.6; }
+body.lb-open { overflow: hidden; }
+.f-display { font-family: 'Rozha One', Georgia, 'Times New Roman', serif; font-weight: 400; line-height: 1.08; letter-spacing: -0.005em; }
+.t-muted { color: var(--muted); }
+.t-gold { color: var(--marigold); }
+.s-night { background: var(--night); }
+.s-wine { background: var(--wine); }
+.s-gold { background: var(--marigold); color: #2a1200; }
+.bd { border: 1px solid var(--line); }
+.bd-t { border-top: 1px solid var(--line); }
+.bd-b { border-bottom: 1px solid var(--line); }
+
+/* focus */
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--haldi); outline-offset: 3px; border-radius: 6px;
+}
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; font-weight: 600; border-radius: 999px; padding: .75rem 1.5rem; line-height: 1.2; transition: background-color .2s, color .2s, border-color .2s; text-align: center; }
+.btn-sm { padding: .5rem 1.1rem; font-size: .9rem; }
+.btn-gold { background: var(--marigold); color: #2a1200; }
+.btn-gold:hover { background: var(--haldi); }
+.btn-line { border: 1.5px solid var(--marigold); color: var(--haldi); }
+.btn-line:hover { background: var(--marigold); color: #2a1200; }
+.btn-dark { background: #2a1200; color: var(--haldi); }
+.btn-dark:hover { background: #000; }
+.btn-wa { background: #1fa855; color: #fff; }
+.btn-wa:hover { background: #25c364; }
+.hide-sm { display: none; }
+@media (min-width: 640px) { .hide-sm { display: inline-flex; } }
+
+/* header with garland hanging from it */
+.site-head { position: sticky; top: 0; z-index: 60; background: rgba(27, 8, 16, .94); backdrop-filter: blur(8px); border-bottom: 2px solid var(--marigold); }
+.site-head::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 54px; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2296%22%20height%3D%2254%22%20viewBox%3D%220%200%2096%2054%22%3E%3Cpath%20d%3D%22M0%206%20Q48%2040%2096%206%22%20fill%3D%22none%22%20stroke%3D%22%232f7d4f%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%226.0%22%20cy%3D%2210.0%22%20r%3D%225.2%22%20fill%3D%22%23f6a81c%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%226.0%22%20cy%3D%2210.0%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Ccircle%20cx%3D%2218.0%22%20cy%3D%2216.4%22%20r%3D%225.2%22%20fill%3D%22%23ffd65a%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2218.0%22%20cy%3D%2216.4%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Ccircle%20cx%3D%2230.0%22%20cy%3D%2220.6%22%20r%3D%225.2%22%20fill%3D%22%23f6a81c%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2230.0%22%20cy%3D%2220.6%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Ccircle%20cx%3D%2242.0%22%20cy%3D%2222.7%22%20r%3D%225.2%22%20fill%3D%22%23ffd65a%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2242.0%22%20cy%3D%2222.7%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Ccircle%20cx%3D%2254.0%22%20cy%3D%2222.7%22%20r%3D%225.2%22%20fill%3D%22%23f6a81c%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2254.0%22%20cy%3D%2222.7%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Ccircle%20cx%3D%2266.0%22%20cy%3D%2220.6%22%20r%3D%225.2%22%20fill%3D%22%23ffd65a%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2266.0%22%20cy%3D%2220.6%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Ccircle%20cx%3D%2278.0%22%20cy%3D%2216.4%22%20r%3D%225.2%22%20fill%3D%22%23f6a81c%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2278.0%22%20cy%3D%2216.4%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Ccircle%20cx%3D%2290.0%22%20cy%3D%2210.0%22%20r%3D%225.2%22%20fill%3D%22%23ffd65a%22%20stroke%3D%22%23b45f06%22%20stroke-width%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2290.0%22%20cy%3D%2210.0%22%20r%3D%221.6%22%20fill%3D%22%23b45f06%22%2F%3E%3Cpath%20d%3D%22M48%2025%20C41%2031%2041%2040%2048%2046%20C55%2040%2055%2031%2048%2025Z%22%20fill%3D%22%232f7d4f%22%2F%3E%3Cpath%20d%3D%22M48%2027%20L48%2044%22%20stroke%3D%22%238fd0a3%22%20stroke-width%3D%22.8%22%2F%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%223%22%20fill%3D%22%23d6243f%22%2F%3E%3C%2Fsvg%3E") repeat-x left top; pointer-events: none; z-index: 2; filter: drop-shadow(0 3px 3px rgba(0,0,0,.45)); }
+.nav-link { padding: .5rem .85rem; border-radius: 999px; font-size: .95rem; font-weight: 500; color: var(--text); transition: background-color .2s, color .2s; }
+.nav-link:hover { color: var(--haldi); }
+.nav-link[aria-current="page"] { background: var(--wine2); color: var(--haldi); }
+summary { list-style: none; cursor: pointer; }
+summary::-webkit-details-marker { display: none; }
+
+/* hero slideshow: the one moving thing on the site */
+.slide { position: absolute; inset: 0; opacity: 0; animation: slide 28s infinite; }
+.slide:nth-child(1) { animation-delay: -1.1s; }
+.slide:nth-child(2) { animation-delay: 5.9s; }
+.slide:nth-child(3) { animation-delay: 12.9s; }
+.slide:nth-child(4) { animation-delay: 19.9s; }
+@keyframes slide { 0% { opacity: 0; } 4% { opacity: 1; } 25% { opacity: 1; } 29% { opacity: 0; } 100% { opacity: 0; } }
+.hero-shade { background: linear-gradient(90deg, rgba(27,8,16,.94) 0%, rgba(27,8,16,.78) 42%, rgba(27,8,16,.2) 100%), linear-gradient(0deg, var(--night) 0%, rgba(27,8,16,0) 30%); }
+@media (max-width: 767px) { .hero-shade { background: linear-gradient(0deg, rgba(27,8,16,.96) 0%, rgba(27,8,16,.82) 55%, rgba(27,8,16,.55) 100%); } }
+
+/* mandap-arch photo frame */
+.arch { display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 999px 999px 18px 18px; outline: 2px solid var(--marigold); outline-offset: 7px; background: var(--wine); }
+.arch img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.tile:hover .arch img, .tile:focus-visible .arch img { transform: scale(1.06); }
+
+/* gallery */
+.shot { position: relative; display: block; width: 100%; cursor: zoom-in; background: var(--wine); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot .zoom-tip { position: absolute; right: .6rem; bottom: .6rem; background: rgba(27,8,16,.8); color: var(--haldi); border-radius: 999px; width: 2.25rem; height: 2.25rem; display: flex; align-items: center; justify-content: center; font-size: .9rem; }
+.card { background: var(--wine); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: border-color .2s; }
+.card:hover { border-color: var(--marigold); }
+
+/* rate-card list */
+.rate-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.rate-row:first-child { border-top: 1px solid var(--line); }
+
+/* form */
+.field { width: 100%; background: var(--night); border: 1px solid var(--line); border-radius: .75rem; padding: .75rem 1rem; color: var(--text); font-size: 1rem; }
+.field::placeholder { color: #8f7466; }
+.field:focus { border-color: var(--marigold); }
+.chip { display: flex; align-items: center; gap: .5rem; background: var(--night); border: 1px solid var(--line); border-radius: 999px; padding: .5rem .9rem; font-size: .92rem; cursor: pointer; }
+.chip:hover { border-color: var(--marigold); }
+.chip:has(input:checked) { border-color: var(--marigold); background: rgba(246,168,28,.14); color: var(--haldi); }
+.chip input { accent-color: var(--marigold); }
+
+/* snap strip */
+.strip { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 1rem; scrollbar-color: var(--marigold) var(--wine); }
+.strip a { flex: none; scroll-snap-align: start; display: block; }
+.strip img { height: 17rem; width: auto; border-radius: 12px; display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .slide { animation: none; }
+  .slide:first-child { opacity: 1; }
+  * { transition: none !important; }
+}

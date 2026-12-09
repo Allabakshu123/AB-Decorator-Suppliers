@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found | A1 Decorator &amp; Suppliers</title>
+    <meta name="theme-color" content="#1b0810">
+    <style>
+        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; background: #1b0810; color: #f8eee3; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+        .mark { width: 64px; height: 64px; border-radius: 50%; background: #f6a81c; color: #2a1200; font: 700 26px Georgia, serif; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; }
+        h1 { font: 400 2.5rem Georgia, serif; margin: 0 0 .75rem; }
+        p { color: #d2b9ab; margin: 0 0 2rem; }
+        a { display: inline-block; background: #f6a81c; color: #2a1200; font-weight: 600; padding: .8rem 1.6rem; border-radius: 999px; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="mark">A1</div>
+        <h1>Page not found</h1>
+        <p>This page does not exist or has moved.</p>
+        <a id="homeLink" href="/">Go to the home page</a>
+    </main>
+    <script>
+        /* On GitHub project pages the site lives at /<repo>/, so build the home link from the URL. */
+        (function () {
+            var gh = location.hostname.indexOf('.github.io') > -1, seg = location.pathname.split('/')[1];
+            document.getElementById('homeLink').href = (gh && seg) ? '/' + seg + '/' : '/';
+        })();
+    </script>
+</body>
+</html>
