@@ -31,6 +31,22 @@ var GOATCOUNTER_CODE = '';
     else if (h.indexOf('tel:') === 0) track('call-tap');
   });
 
+  /* ---------- Share and booking links use the address the site is really on ----------
+     So the links keep working if the repository is ever renamed or the site moves. */
+  (function () {
+    if (location.protocol.indexOf('http') !== 0) return;
+    var base = location.href.split('#')[0].split('?')[0].replace(/[^\/]*$/, '');
+    var WA = '919491420236';
+    Array.prototype.forEach.call(document.querySelectorAll('[data-share-path]'), function (a) {
+      var text = (a.getAttribute('data-title') || '') + ': ' + base + a.getAttribute('data-share-path');
+      a.href = 'https://wa.me/?text=' + encodeURIComponent(text);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-book-path]'), function (a) {
+      var text = a.getAttribute('data-book-msg') + ' I like this one: ' + a.getAttribute('data-title') + ' ' + base + a.getAttribute('data-book-path');
+      a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+    });
+  })();
+
   /* ---------- Lightbox (gallery pages) ---------- */
   var modal = document.getElementById('lightbox');
   if (modal) {
@@ -90,6 +106,14 @@ var GOATCOUNTER_CODE = '';
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
+    /* old-style links like gallery.html#stage2 open that photo */
+    if (location.hash.length > 1) {
+      var hid = decodeURIComponent(location.hash.slice(1));
+      for (var k = 0; k < triggers.length; k++) {
+        var card = triggers[k].closest('article');
+        if (card && card.id === hid) { open(k); break; }
+      }
+    }
     /* swipe on touch screens */
     var x0 = null;
     modal.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });

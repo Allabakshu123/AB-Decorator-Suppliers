@@ -77,6 +77,10 @@ summary::-webkit-details-marker { display: none; }
 .card { display: flex; flex-direction: column; background: var(--wine); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: border-color .2s; }
 .card:hover { border-color: var(--marigold); }
 .card { scroll-margin-top: 7rem; }
+.view-photo { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--wine); }
+.view-photo img { display: block; width: 100%; height: auto; }
+.view-photo.cutout { background: linear-gradient(160deg, #ffd65a, #f6a81c); }
+.view-photo.cutout img { mix-blend-mode: multiply; }
 .card:target { border-color: var(--marigold); box-shadow: 0 0 0 3px rgba(246,168,28,.35); }
 
 /* rate-card list */
