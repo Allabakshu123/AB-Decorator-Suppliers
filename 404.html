@@ -6,10 +6,12 @@
     <title>Page not found | AB Decorator &amp; Suppliers</title>
     <meta name="theme-color" content="#1b0810">
     <style>
-        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; background: #1b0810; color: #f8eee3; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+        body { margin: 0; min-height: 100vh; padding-bottom: 6rem; box-sizing: border-box; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; background: #1b0810; color: #f8eee3; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
         .mark { width: 64px; height: 64px; border-radius: 50%; background: #f6a81c; color: #2a1200; font: 700 26px Georgia, serif; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; }
         h1 { font: 400 2.5rem Georgia, serif; margin: 0 0 .75rem; }
         p { color: #d2b9ab; margin: 0 0 2rem; }
+        .credit { margin: 3rem 0 0; font-size: .85rem; line-height: 1.7; color: #d2b9ab; }
+        .credit a { display: inline; background: none; padding: 0; border-radius: 0; font-weight: 600; color: #ffd65a; }
         a { display: inline-block; background: #f6a81c; color: #2a1200; font-weight: 600; padding: .8rem 1.6rem; border-radius: 999px; text-decoration: none; }
     </style>
 </head>
@@ -19,7 +21,12 @@
         <h1>Page not found</h1>
         <p>This page does not exist or has moved.</p>
         <a id="homeLink" href="/">Go to the home page</a>
+        <p class="credit">&copy; 2026 SAB IT Solutions. All rights reserved.<br>Developed and managed by SAB IT Solutions<br>Contact us for IT solutions and AI automations. Call for more details.<br><a href="tel:+916305803424">+91 63058 03424</a> | <a href="mailto:shaikafzalbasha123@gmail.com">shaikafzalbasha123@gmail.com</a></p>
     </main>
+    <footer style="position: fixed; left: 0; right: 0; bottom: 0; padding: 1rem; text-align: center; font-size: .85rem; color: #d2b9ab; border-top: 1px solid #64293f; background: #2d0f1c;">
+        <p style="margin: 0">&copy; 2026 SAB IT Solutions. All rights reserved. Developed and managed by SAB IT Solutions.</p>
+        <p style="margin: .25rem 0 0; color: #d2b9ab">Contact us for IT solutions and AI automations. Call for more details: <a href="tel:+916305803424" style="color: #ffd65a; background: none; padding: 0; border-radius: 0; font-weight: 600">+91 63058 03424</a> | <a href="mailto:shaikafzalbasha123@gmail.com" style="color: #ffd65a; background: none; padding: 0; border-radius: 0; font-weight: 600">shaikafzalbasha123@gmail.com</a></p>
+    </footer>
     <script>
         /* On GitHub project pages the site lives at /<repo>/, so build the home link from the URL. */
         (function () {

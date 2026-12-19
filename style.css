@@ -68,10 +68,13 @@ summary::-webkit-details-marker { display: none; }
 .tile:hover .arch img, .tile:focus-visible .arch img { transform: scale(1.06); }
 
 /* gallery */
-.shot { position: relative; display: block; width: 100%; cursor: zoom-in; background: var(--wine); }
-.shot img { display: block; width: 100%; height: auto; }
+.shot { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; cursor: zoom-in; background: var(--wine); }
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.shot.cutout, .arch.cutout { background: linear-gradient(160deg, #ffd65a, #f6a81c); }
+.shot.cutout img, .arch.cutout img { object-fit: contain; mix-blend-mode: multiply; }
+.arch.cutout img { object-fit: cover; }
 .shot .zoom-tip { position: absolute; right: .6rem; bottom: .6rem; background: rgba(27,8,16,.8); color: var(--haldi); border-radius: 999px; width: 2.25rem; height: 2.25rem; display: flex; align-items: center; justify-content: center; font-size: .9rem; }
-.card { background: var(--wine); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: border-color .2s; }
+.card { display: flex; flex-direction: column; background: var(--wine); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: border-color .2s; }
 .card:hover { border-color: var(--marigold); }
 .card { scroll-margin-top: 7rem; }
 .card:target { border-color: var(--marigold); box-shadow: 0 0 0 3px rgba(246,168,28,.35); }
@@ -90,9 +93,10 @@ summary::-webkit-details-marker { display: none; }
 .chip input { accent-color: var(--marigold); }
 
 /* snap strip */
-.strip { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 1rem; scrollbar-color: var(--marigold) var(--wine); }
+.strip { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x proximity; padding: 0 max(1rem, calc((100vw - 80rem) / 2 + 1.5rem)) 1rem; scroll-padding-inline: max(1rem, calc((100vw - 80rem) / 2 + 1.5rem)); scrollbar-color: var(--marigold) var(--wine); }
 .strip a { flex: none; scroll-snap-align: start; display: block; }
-.strip img { height: 17rem; width: auto; border-radius: 12px; display: block; }
+.strip img { height: 14rem; width: auto; border-radius: 12px; display: block; }
+@media (min-width: 640px) { .strip img { height: 17rem; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
