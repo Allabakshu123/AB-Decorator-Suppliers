@@ -1,6 +1,35 @@
-/* A1 Decorator & Suppliers - shared behaviour */
+/* AB Decorator & Suppliers - shared behaviour */
+/* ---------- Visitor counter (optional, free, no cookies) ----------
+   1. Sign up at https://www.goatcounter.com and choose a site code, e.g. a1decorators
+   2. Put that code between the quotes below, save, and upload this file to GitHub.
+   Leave it empty to keep the counter off. */
+var GOATCOUNTER_CODE = '';
+
 (function () {
   'use strict';
+
+  if (GOATCOUNTER_CODE) {
+    var gc = document.createElement('script');
+    gc.async = true;
+    gc.src = 'https://gc.zgo.at/count.js';
+    gc.setAttribute('data-goatcounter', 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count');
+    document.head.appendChild(gc);
+  }
+  function track(name) {
+    try {
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: name, title: name, event: true });
+      }
+    } catch (e) { /* counting must never break the page */ }
+  }
+  /* count taps on WhatsApp and call links */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('https://wa.me/') === 0) track('whatsapp-tap');
+    else if (h.indexOf('tel:') === 0) track('call-tap');
+  });
 
   /* ---------- Lightbox (gallery pages) ---------- */
   var modal = document.getElementById('lightbox');
@@ -72,22 +101,22 @@
     });
   }
 
-  /* ---------- Enquiry form -> WhatsApp ---------- */
+  /* ---------- Enquiry form -> WhatsApp or text message ---------- */
   var form = document.getElementById('enquiryForm');
   if (form) {
     var PHONE = '919491420236';
     var err = document.getElementById('formError');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
+
+    function buildMessage() {
       var name = form.elements.name.value.trim();
       if (!name) {
         err.classList.remove('hidden');
         form.elements.name.focus();
-        return;
+        return null;
       }
       err.classList.add('hidden');
       var svc = Array.prototype.map.call(form.querySelectorAll('input[name="svc"]:checked'), function (c) { return c.value; });
-      var lines = ['Hello A1 Decorator & Suppliers,', 'I would like to enquire about your services.', '', 'Name: ' + name];
+      var lines = ['Hello AB Decorator & Suppliers,', 'I would like to enquire about your services.', '', 'Name: ' + name];
       if (form.elements.event.value) lines.push('Event: ' + form.elements.event.value);
       if (form.elements.date.value) {
         var d = new Date(form.elements.date.value + 'T00:00:00');
@@ -96,9 +125,31 @@
       if (form.elements.venue.value.trim()) lines.push('Venue: ' + form.elements.venue.value.trim());
       if (svc.length) lines.push('Need: ' + svc.join(', '));
       if (form.elements.msg.value.trim()) lines.push('Details: ' + form.elements.msg.value.trim());
-      var url = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(lines.join('\n'));
-      window.open(url, '_blank', 'noopener');
+      return lines.join('\n');
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var text = buildMessage();
+      if (!text) return;
+      track('enquiry-whatsapp');
+      window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
+
+    var smsBtn = document.getElementById('smsBtn');
+    if (smsBtn) {
+      smsBtn.addEventListener('click', function () {
+        var text = buildMessage();
+        if (!text) return;
+        track('enquiry-sms');
+        var a = document.createElement('a');
+        a.href = 'sms:+' + PHONE + '?&body=' + encodeURIComponent(text);
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      });
+    }
+
     var dateInput = document.getElementById('f-date');
     if (dateInput) {
       var t = new Date();

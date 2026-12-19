@@ -1,4 +1,4 @@
-# A1 Decorator & Suppliers website
+# AB Decorator & Suppliers website
 
 Static website (HTML + Tailwind CDN). No build step. Works on GitHub Pages.
 
@@ -20,6 +20,9 @@ Static website (HTML + Tailwind CDN). No build step. Works on GitHub Pages.
 | `hero.jpeg` | Not used on the pages at the moment |
 
 ## Updating
+- **Send a customer one link instead of many photos:** every photo has a **Send** button that opens WhatsApp with a link straight to that photo, and every gallery page has **Send this gallery on WhatsApp**.
+- **Turn on the visitor counter:** sign up free at goatcounter.com, then put your site code in the first line of `site.js` (`GOATCOUNTER_CODE`). It then counts visits, WhatsApp taps, calls and enquiry-form sends, with no cookies.
+- **Make the "Get directions" button exact:** it opens a Google Maps search for the address. In Google Maps, find the shop, tap Share, copy the link, then search every page for `google.com/maps` and replace the link.
 - **Add customer reviews:** open `index.html`, find `CUSTOMER REVIEWS`, paste real reviews into the cards, then remove the opening comment and the `END REVIEWS` line.
 - **Add a gallery photo:** copy one `<article class="card ...">` block in the gallery page, then change the image file name, title and text. Keep photos under about 300 KB.
 - **Change the home page slideshow:** edit the four `<img class="slide ...">` lines in `index.html`.

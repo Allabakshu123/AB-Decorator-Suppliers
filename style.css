@@ -1,4 +1,4 @@
-/* A1 Decorator & Suppliers - look and feel (on top of Tailwind) */
+/* AB Decorator & Suppliers - look and feel (on top of Tailwind) */
 :root {
   --night: #1b0810;
   --wine: #2d0f1c;
@@ -73,6 +73,8 @@ summary::-webkit-details-marker { display: none; }
 .shot .zoom-tip { position: absolute; right: .6rem; bottom: .6rem; background: rgba(27,8,16,.8); color: var(--haldi); border-radius: 999px; width: 2.25rem; height: 2.25rem; display: flex; align-items: center; justify-content: center; font-size: .9rem; }
 .card { background: var(--wine); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: border-color .2s; }
 .card:hover { border-color: var(--marigold); }
+.card { scroll-margin-top: 7rem; }
+.card:target { border-color: var(--marigold); box-shadow: 0 0 0 3px rgba(246,168,28,.35); }
 
 /* rate-card list */
 .rate-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
